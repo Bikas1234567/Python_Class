@@ -1,0 +1,2 @@
+print("Bikash")
+print("Dawadi")

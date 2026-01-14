@@ -1,0 +1,13 @@
+"""
+print("Bikash")
+print("Ram")
+print("Dawadi")
+print("Dawadi")
+print("Dawadi")
+print("Dawadi")
+"""
+#print("Dawadi")
+print("Dawadi")
+print("Dawadi")
+print("Dawadi")
+print("Dawadi")
